@@ -1,7 +1,7 @@
 // app/api/stripe/prices/route.ts
 import { NextRequest } from 'next/server'
 import { apiSuccess } from '@/lib/api-response'
-import { PLAN_CONFIGS } from '@teachai/types'
+import { PLAN_CONFIGS } from '@/types/index'
 
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url)

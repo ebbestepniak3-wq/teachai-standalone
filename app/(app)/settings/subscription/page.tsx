@@ -4,7 +4,7 @@ import { getServerUser } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { redirect } from 'next/navigation'
 import { SubscriptionManager } from '@/components/stripe/subscription-manager'
-import { PLAN_CONFIGS } from '@teachai/types'
+import { PLAN_CONFIGS } from '@/types/index'
 
 export const metadata: Metadata = { title: 'Abonnement' }
 

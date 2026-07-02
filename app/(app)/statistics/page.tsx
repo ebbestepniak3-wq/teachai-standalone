@@ -6,7 +6,7 @@ import { redirect } from 'next/navigation'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
 import { BarChart3, TrendingUp, Clock, FileText, CheckCircle, Target, Calendar } from 'lucide-react'
-import { PLAN_CONFIGS } from '@teachai/types'
+import { PLAN_CONFIGS } from '@/types/index'
 
 export const metadata: Metadata = { title: 'Statistiken' }
 

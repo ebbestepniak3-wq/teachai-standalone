@@ -6,7 +6,7 @@ import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { CreditCard, TrendingUp, Users, DollarSign } from 'lucide-react'
 import { formatDate, formatCurrency } from '@/lib/utils'
-import { PLAN_CONFIGS } from '@teachai/types'
+import { PLAN_CONFIGS } from '@/types/index'
 
 export const metadata: Metadata = { title: 'Abonnements' }
 

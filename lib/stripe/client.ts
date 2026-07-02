@@ -2,7 +2,7 @@
 
 import Stripe from 'stripe'
 import { logger } from '@/lib/logger'
-import { PLAN_CONFIGS } from '@teachai/types'
+import { PLAN_CONFIGS } from '@/types/index'
 
 // Stripe singleton
 let stripeInstance: Stripe | null = null

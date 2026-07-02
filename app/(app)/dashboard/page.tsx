@@ -13,7 +13,7 @@ import {
   TrendingUp, CheckCircle, AlertCircle, Zap, Calendar,
   Plus, ChevronRight, Award, Target,
 } from 'lucide-react'
-import { PLAN_CONFIGS } from '@teachai/types'
+import { PLAN_CONFIGS } from '@/types/index'
 import { formatDate } from '@/lib/utils'
 
 export const metadata: Metadata = { title: 'Dashboard' }

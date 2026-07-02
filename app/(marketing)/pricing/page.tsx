@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { Check, X, Zap, Sparkles, Rocket, Crown } from 'lucide-react'
-import { PLAN_CONFIGS } from '@teachai/types'
+import { PLAN_CONFIGS } from '@/types/index'
 import { cn } from '@/lib/utils'
 
 export const metadata: Metadata = { title: 'Preise' }

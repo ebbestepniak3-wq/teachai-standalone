@@ -8,7 +8,7 @@ import {
   Users, TrendingUp, Lock, Globe, ChevronRight, Play,
   CheckCircle, BookOpen, Award, BarChart3, MessageSquare,
 } from 'lucide-react'
-import { PLAN_CONFIGS } from '@teachai/types'
+import { PLAN_CONFIGS } from '@/types/index'
 import { JsonLd, softwareApplicationSchema, faqSchema } from '@/components/seo/meta'
 
 /* ── Data ─────────────────────────────────────────────────────────── */

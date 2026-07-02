@@ -4,7 +4,7 @@ import { getServerUser } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { apiError, apiUnauthorized } from '@/lib/api-response'
 import { logger } from '@/lib/logger'
-import { PLAN_CONFIGS } from '@teachai/types'
+import { PLAN_CONFIGS } from '@/types/index'
 import { z } from 'zod'
 
 const schema = z.object({
